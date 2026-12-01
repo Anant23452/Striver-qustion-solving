@@ -1,50 +1,19 @@
-<div align="center" style="background:selmon; padding: 24px; border-radius: 14px;">
-  
-# Striver Sheet DSA Questions
+# Striver Sheet Practice Plan
 
-</div>
+A planned tracker for working through Striver's DSA/SDE sheet.
 
-A clean and simple repository to track my solutions for the **Striver’s SDE/DSA Sheet**.  
-This repo contains well-structured code, explanations, and progress tracking.
+**Current state:** this repository contains the README only. The topic directories and completed solutions described in the earlier README have not been added yet.
 
-## 📁 Folder Structure
-```
-Striver-qustion-solving/
-├─ Arrays/
-├─ Strings/
-├─ LinkedList/
-├─ Stack_Queue/
-├─ Trees/
-├─ Graphs/
-├─ DP/
-└─ Misc/
-```
+## Planned topics
 
-## ✅ How to Run
-1. Clone the repo
-   ```bash
-   git clone https://github.com/Anant23452/Striver-qustion-solving
-   cd Striver-qustion-solving
-   ```
-2. Open the problem folder and run the solution file.
+- [ ] Arrays and strings
+- [ ] Linked lists
+- [ ] Stacks and queues
+- [ ] Trees and graphs
+- [ ] Dynamic programming
 
-## 🧭 Progress
-- [ ] Arrays
-- [ ] Strings
-- [ ] Linked List
-- [ ] Stack & Queue
-- [ ] Trees
-- [ ] Graphs
-- [ ] Dynamic Programming
-- [ ] Miscellaneous
+For each solution, include the problem link, approach, time/space complexity, and a few edge cases. Update this checklist only when source files are actually present.
 
-## 🤝 Contributing
-Feel free to open issues or PRs with improvements or alternative approaches.
+For existing JavaScript submissions, see [Leetcode-Dsa-js](https://github.com/Anant23452/Leetcode-Dsa-js).
 
-## 📝 Notes
-- Each solution includes **time & space complexity** where possible.
-- Code is written to be **readable** and **beginner-friendly**.
-
----
-
-> Tip: The white background you see above is added using an HTML `<div>` with inline CSS. GitHub supports basic HTML in README files.
+Striver's sheet and its teaching material remain attributable to their creators. This repository is a personal learning tracker, not the original curriculum.
